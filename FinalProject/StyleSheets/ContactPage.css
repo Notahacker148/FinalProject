@@ -1,0 +1,63 @@
+body{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+main {
+
+}
+/* Keeping the outline is a strategic choice here so people can know it's an actual link and not be confused
+as to where the 24/7 line is etc and it links nowhere*/
+
+.HumanContact {
+    display: flex;
+    width: auto;
+    height: 500px;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+    padding-top: 25px ;
+}
+.Eurekaimg{
+    width: auto;
+    height: 500px;
+    border-radius: 100px;
+    box-shadow: 0 25px 20px rgba(0,0,0,0.1)
+}
+.HumanContact > div > a {
+
+    color: black    ;
+}
+.RobotHelp {
+    display: flex;
+    width: auto;
+    height: 500px;
+    gap: 20px;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 25px;
+}
+
+.TerryChatRobot {
+    flex-direction: row-reverse;
+    width: auto;
+    height: 500px;
+    border-radius: 100px;
+    box-shadow: 0 25px 20px rgba(0,0,0,0.1)
+}
+.RobotHelp > div > a {
+
+    color: black;
+
+}
+.RobotHelp > div > p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    height: auto;
+    justify-content: flex-start;
+    font-family: "Baskerville Old Face";
+}
+

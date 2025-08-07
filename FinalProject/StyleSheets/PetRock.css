@@ -1,0 +1,51 @@
+head {
+
+}
+main {
+    font-family: sans-serif;
+    margin: 0;
+
+}
+body {
+    margin: 0;
+    width: auto;
+    height: auto;
+    padding: 0;
+}
+.RockCollection {
+    display: flex;
+    width: auto;
+    height: auto;
+
+}
+.RockCollection > img {
+    display: flex;
+    flex-direction: row;
+    width: 1200px;
+    height: 1000px;
+    gap: 15px;
+
+}
+.Rock1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    height: 500px;
+    padding-left: 25px;
+    padding-top: 12%;
+    justify-content: flex-start;
+    font-family: "Baskerville Old Face" ;
+}
+/* This was honestly kind of useless but reckoned I'd leave it in since it was a dumb find, some guy on a reddit
+insisted upon insisted that this, gone-weight: bold; was different than the h2 element in terms of amount of bold
+I didnt argue but he definitely did with others, so I checked and it's exactly the same
+
+.Rock1 > h2 {
+    font-weight: bold;
+}
+*/
+
+.Rock1 {
+    font-size: px;
+}

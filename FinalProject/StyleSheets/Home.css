@@ -1,0 +1,134 @@
+/* Generic Content */
+head {
+
+}
+main {
+    font-family: sans-serif;
+    margin: 0;
+
+}
+body {
+     margin: 0;
+     width: auto;
+     height: auto;
+     padding: 0;
+ }
+/* All Banner Content Here */
+.Banner {
+    display: flex;
+    height: 600px;
+    width: auto;
+    background-color: #c4e0ec;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+.Banner > div > h1 {
+    font-family: "Times New Roman";
+    font-size: 8vw;
+    margin: 0;
+    text-align: center;
+    letter-spacing: 40px;
+    font-style: italic;
+}
+/* End of Banner Content */
+
+/* Main Home Page Content */
+.Shop {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 50px;
+    padding-bottom: 100px;
+    max-width: 3200px;
+    margin: 5px;
+    font-family: "Times New Roman";
+}
+.PetRockImg {
+    display: flex;
+    flex: 1 1 calc(33.333% - 1.5rem);
+    align-items: flex-start;
+    gap: 30px;
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+}
+.PetRockImg > a > img {
+    width: auto;
+    height: 200px;
+}
+.PetRockText {
+    flex: 1 1 calc(33.33% - 1.5rem);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    box-sizing: border-box;
+    max-width: 250px;
+}
+.PagerImg {
+    display: flex;
+    flex: 1 1 calc(33.333% - 1.5rem);
+    align-items: flex-start;
+    gap: 30px;
+    object-fit: cover;
+}
+.PagerImg > a > Img {
+    width: auto;
+    height: 200px;
+}
+.PagerText {
+    flex: 1 1 calc(33.33% - 1.5rem);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    box-sizing: border-box;
+    max-width: 250px;
+}
+.DollImg {
+    display: flex;
+    flex: 1 1 calc(33.333% - 1.5rem);
+    align-items: flex-start;
+    gap: 30px;
+    object-fit: cover;
+}
+.DollImg > a > img {
+    width: auto;
+    height: 200px;
+}
+.DollText {
+    /* Another very useful function to have here, allows for lots of customizability I feel like, the more I go
+    looking the more useful stuff I find */
+    flex: 1 1 calc(33.33% - 1.5rem);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    box-sizing: border-box;
+    max-width: 250px;
+}
+.Testimonials {
+    display: flex;
+    font-size: 50px;
+    font-family: "Baskerville Old Face";
+    justify-content: center;
+    padding-bottom: 0;
+}
+/* End of Home Page Content*/
+
+/* This was a god send, I was looking for ways to just make it work on the little screens, without affects on the entire
+thing, and this worked out pretty nicely, also being able to add .Doll .Pager and .PetRock all to the same line
+without breaking it is very useful, I thought it might work and it did*/
+@media (max-width: 480px) {
+    .DollText .PagerText .PetRockText   {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        min-width: auto;
+    }
+}
+@media (max-width: 600px) {
+    .DollImg .PagerImg .PetRockImg {
+        margin-bottom: 20px;
+    }
+
+}

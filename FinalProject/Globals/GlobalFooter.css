@@ -1,0 +1,43 @@
+/* Put All Footer Content Here */
+.Footer {
+    height: 175px;
+    margin-top: auto;
+    background-color: #e3e3e3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Times New Roman";
+
+    /* Was having very annoying floating problems, but this did the trick, felt like someone had sucked out a page
+     of knowledge as I stared trying to troubleshoot */
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+.Recommended {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding-left: 500px;
+    gap: 1px;
+}
+.Recommended a {
+    color: black;
+    text-decoration: none;
+    outline: none;
+    margin: 0;
+    font-size: 10px;
+}
+.ContactFooter {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding-right: 300px;
+    padding-bottom: 0;
+}
+.ContactFooter a {
+    outline: none;
+    text-decoration: none;
+    font-size: 10px;
+    color: black;
+}

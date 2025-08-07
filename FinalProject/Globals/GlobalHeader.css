@@ -1,0 +1,37 @@
+header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    height: 120px;
+    width: auto;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background-color: #e3e3e3;
+
+}
+.Logo {
+    width: 150px;
+    height: 120px;
+}
+.Nav {
+    display: flex;
+    justify-content: space-around;
+    width: auto ;
+    height: 80px;
+}
+/* I spent so much time monkeying around with this when the flex: 1 and space-around existed , could have shed a tear */
+.Nav-Links {
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+}
+.Nav-Links a {
+    color: black;
+    text-decoration: none;
+    outline: none;
+    padding: 10px 0;
+}
+
+
+
